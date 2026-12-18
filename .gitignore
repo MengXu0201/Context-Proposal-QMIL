@@ -1,0 +1,40 @@
+# Datasets, records, and splits
+data/
+datasets/
+splits/
+records/
+*.csv
+*.json
+*.jsonl
+*.txt
+!requirements.txt
+*.avi
+*.mp4
+*.png
+*.jpg
+*.jpeg
+*.zip
+
+# Checkpoints and generated outputs
+runs/
+outputs/
+checkpoints/
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+*.npy
+*.npz
+*.pkl
+*.log
+
+# Caches and system files
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
+__MACOSX/
+.idea/
+.vscode/
+*.swp
+.env
