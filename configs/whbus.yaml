@@ -1,0 +1,16 @@
+dataset: whbus
+encoder: convnext_tiny_in22k
+max_context_length: 6
+context_topk: 6
+temperature: 2.0
+encoder_lr: 3.0e-05
+new_module_lr: 0.0003
+weight_decay: 0.001
+score_dropout: 0.2
+video_dropout: 0.3
+lambda_branch: 0.5
+lambda_gate: 0.25
+lambda_risk: 0.05
+risk_margin: 0.02
+lambda_overlap: 0.005
+utility_temperature: 0.5
